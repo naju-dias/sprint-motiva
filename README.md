@@ -141,7 +141,7 @@ equipamentos = [
 
 ### 3.4 Classificação em fluxograma (Opção B escolhida)
 
-![Fluxograma de classificação](docs/img/fluxograma-classificacao.png)
+![Fluxograma de classificação](fluxograma-classificacao.png)
 
 **Variáveis:** `IS`, `disponibilidade_pct`, `horas_offline`. **Regras:**
 
@@ -184,7 +184,7 @@ Exemplo (PMV-007): `100 − (0,30·55 + 0,25·35 + 0,20·55,6 + 0,15·25 + 0,10�
 
 ### 4.1 Arquitetura da solução (Opção C escolhida)
 
-![Arquitetura do CMA](docs/img/arquitetura-cma.png)
+![Arquitetura do CMA](arquitetura-cma.png)
 
 | Camada | Responsabilidade |
 |---|---|
@@ -221,7 +221,7 @@ Resultado: **`IS ≈ 88,5 − 3,71 · semana`** (R² ≈ 0,99).
 - Previsão para a semana 9: **≈ 55**.
 - O IS cruza **40** (limite crítico) por volta da **semana 13**, ou seja, cerca de 5 semanas depois da última medição.
 
-![Tendência de degradação](docs/img/tendencia-exemplo.png)
+![Tendência de degradação](tendencia-exemplo.png)
 
 **Uso na decisão:** uma queda constante antecipa a necessidade de inspeção **antes** de o ativo se tornar crítico. **Limitação:** assume tendência linear e não captura falhas bruscas (ex.: raio, vandalismo).
 
